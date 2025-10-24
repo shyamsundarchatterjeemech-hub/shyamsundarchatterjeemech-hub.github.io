@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shyamsundar Chatterjee - Professional Profile</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic contact points -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        /* Define Inter font and set base styles */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #10b981; /* Accent color: emerald-500 */
+            border-radius: 9999px;
+        }
+
+        /* Timeline styling for Experience */
+        .timeline-item {
+            position: relative;
+            padding-left: 1.5rem;
+            border-left: 2px solid #374151; /* gray-700 */
+        }
+        .timeline-item:last-child {
+            border-left: none; /* Hide line for the last item */
+            padding-bottom: 0;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background-color: #10b981; /* emerald-500 circle */
+            border-radius: 50%;
+            z-index: 10;
+            border: 3px solid #0d1117; /* Matches body background for clean look */
+        }
+
+    </style>
+</head>
+<body class="text-gray-100 antialiased">
+
+    <!-- Main Container -->
+    <div class="max-w-4xl mx-auto p-4 sm:p-8">
+
+        <!-- Header: Name, Title, and Contact Info -->
+        <header class="text-center mb-10 p-6 bg-gray-800 rounded-xl shadow-2xl">
+            
+            <!-- User Profile Picture (Placeholder) -->
+            <img src="https://placehold.co/128x128/10b981/ffffff?text=SC" 
+                 alt="Shyamsundar Chatterjee Profile" 
+                 class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-teal-400 shadow-lg"
+                 onerror="this.onerror=null;this.src='https://placehold.co/128x128/10b981/ffffff?text=SC';">
+            
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                SHYAMSUNDAR CHATTERJEE
+            </h1>
+            <p class="text-xl sm:text-2xl mt-2 font-light text-teal-400">
+                Heavy Earth Moving Machinery & Maintenance Expert
+            </p>
+
+            <!-- Contact Grid -->
+            <div class="mt-6 flex flex-wrap justify-center gap-4 sm:gap-6 text-sm sm:text-base">
+                <div class="flex items-center space-x-2">
+                    <i data-lucide="mail" class="w-4 h-4 text-teal-400"></i>
+                    <a href="mailto:shyamsundar.chatterjee.mech@gmail.com" class="hover:text-teal-400 transition">shyamsundar.c.mech@gmail.com</a>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <i data-lucide="phone" class="w-4 h-4 text-teal-400"></i>
+                    <span>+91 62976 13339</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-teal-400"></i>
+                    <span>Durgapur, West Bengal, India</span>
+                </div>
+            </div>
+            
+            <!-- Download Button -->
+            <div class="mt-8">
+                <!-- IMPORTANT: Replace the '#' in the href attribute with the direct URL to your hosted PDF file. -->
+                <a href="#" download="Shyamsundar_Chatterjee_Resume.pdf" 
+                   class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-sm text-white bg-teal-600 hover:bg-teal-700 transition duration-150 ease-in-out focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500 focus:ring-offset-gray-800">
+                    <i data-lucide="download-cloud" class="w-5 h-5 mr-3"></i>
+                    Download Full Resume (PDF)
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="space-y-12">
+
+            <!-- Summary / Profile -->
+            <section class="bg-gray-800 p-6 rounded-xl shadow-xl">
+                <h2 class="text-3xl font-bold section-title text-white">Profile Summary</h2>
+                <p class="text-gray-300 leading-relaxed text-lg">
+                    Mechanical engineer with more than 7 years of experience as Product Life Management Engineer and experience in workforce allocation, equipment allocation and preventive maintenance, seeking to leverage project management skills and experience towards a leadership role where I can utilise my skillset and knowledge efficiently for organisational growth.
+                </p>
+            </section>
+
+            <!-- Professional Experience (Now Fully Detailed) -->
+            <section class="bg-gray-800 p-6 rounded-xl shadow-xl">
+                <h2 class="text-3xl font-bold section-title text-white">Professional Experience</h2>
+
+                <div class="space-y-8">
+                    <!-- Job 1: Project Manager (Current) -->
+                    <div class="timeline-item pb-8">
+                        <div class="mb-4">
+                            <h3 class="text-xl font-semibold text-teal-400">Project Manager</h3>
+                            <p class="text-lg text-white">M/S Jai Jagdamba, Chitra Colliery, SP Mines Area, Chitra, Jharkhand</p>
+                            <p class="text-sm text-gray-400">June 2025 – Present</p>
+                        </div>
+                        <ul class="list-disc ml-5 space-y-2 text-gray-300">
+                            <li>Commissioning of Over Burden removal project of 27.82 L cum.</li>
+                            <li>Oversee production by excavation method using one Volvo EC480 & one Hyundai 500 LC excavator and 8 Volvo 440 coal mining tippers.</li>
+                            <li>Ensure production in all three shifts and report to ECL. Convey and understand various requirements from ECL.</li>
+                            <li>Optimisation of manpower. Team strength limited to 46 as per requirement of Management.</li>
+                            <li>Documentation and billing for the job.</li>
+                            <li>Oversee maintenance of the fleet with team of mechanics.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Job 2: Maintenance Head (Previous) -->
+                    <div class="timeline-item pb-8">
+                        <div class="mb-4">
+                            <h3 class="text-xl font-semibold text-teal-400">Maintenance Head (AGM: P&M)</h3>
+                            <p class="text-lg text-white">BMS Projects, Amgaon Mines, Salhi, Chhattisgarh</p>
+                            <p class="text-sm text-gray-400">July 2024 – June 2025</p>
+                        </div>
+                        <ul class="list-disc ml-5 space-y-2 text-gray-300">
+                            <li>Led the maintenance division for a heavy equipment fleet, ensuring maximum uptime and operational efficiency in a mining environment.</li>
+                            <li>Implemented rigorous preventive maintenance schedules, reducing equipment breakdown frequency by optimizing resource and workforce allocation.</li>
+                            <li>Managed spares inventory and procurement, reducing operational costs through effective asset management and vendor negotiation.</li>
+                            <li>Directed a team of technicians and mechanics, prioritizing safety and quality standards across all maintenance activities.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Job 3: Product Life Management Engineer (Updated for Caterpillar + SOC) - Last item, no border-left -->
+                    <div class="timeline-item">
+                        <div class="mb-4">
+                            <h3 class="text-xl font-semibold text-teal-400">Product Life Management Engineer</h3>
+                            <p class="text-lg text-white">Caterpillar India Pvt. Ltd.</p>
+                            <p class="text-sm text-gray-400">May 2018 – July 2024</p>
+                        </div>
+                        <ul class="list-disc ml-5 space-y-2 text-gray-300">
+                            <li>Successfully managed the documentation and launch phase for the **SOC** project, ensuring strict adherence to global engineering change processes and documentation standards.</li>
+                            <li>Managed Product Life Cycle (PLC) data, including BOM creation, cost calculation, and component documentation using Teamcenter and Creo.</li>
+                            <li>Oversaw asset allocation and maintenance planning, contributing to a significant improvement in machine uptime and operational effectiveness.</li>
+                            <li>Developed and implemented the Fi-Fo (First-in, First-out) system for raw material inventory, streamlining the supply chain and minimizing waste.</li>
+                            <li>Conducted cost analysis and vendor development activities for key mechanical components, ensuring quality standards and budget adherence.</li>
+                            <li>Actively participated in Kaizen and Quality Circle initiatives, driving continuous process improvement across the production floor.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills, Education, and Publications Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Skills -->
+                <section class="lg:col-span-1 bg-gray-800 p-6 rounded-xl shadow-xl">
+                    <h2 class="text-2xl font-bold section-title text-white">Skills</h2>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-teal-400"></i>Creo, SIS, SOC</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-teal-400"></i>Excel & MS Office, HVC, Teamcenter</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-teal-400"></i>NWAY ERP, LIGHTHOUSE</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-teal-400"></i>Asset Costing</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-teal-400"></i>TATA IPROMIS; JCB LIVELINE</li>
+                    </ul>
+                </section>
+
+                <!-- Education -->
+                <section class="lg:col-span-2 bg-gray-800 p-6 rounded-xl shadow-xl">
+                    <h2 class="text-2xl font-bold section-title text-white">Education</h2>
+
+                    <div class="space-y-4">
+                        <div class="border-b border-gray-700 pb-3">
+                            <h3 class="text-xl font-semibold text-white">B. Tech in Mechanical Engineering</h3>
+                            <p class="text-teal-400">Institute of Engineering and Management, Kolkata</p>
+                            <p class="text-sm text-gray-400">Oct 2014 – May 2018 | DGPA 7.3</p>
+                        </div>
+                        <div class="border-b border-gray-700 pb-3">
+                            <h3 class="text-xl font-semibold text-white">Higher Secondary School Certificate</h3>
+                            <p class="text-teal-400">Hemsheela Model School Durgapur</p>
+                            <p class="text-sm text-gray-400">2012 – 2014 | CBSE (HS) - 80%</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">Secondary School Certificate Examination</h3>
+                            <p class="text-teal-400">St. Xavier's School, Durgapur</p>
+                            <p class="text-sm text-gray-400">2000 – 2012 | ICSE - 82.89%</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Publications -->
+                <section class="lg:col-span-3 bg-gray-800 p-6 rounded-xl shadow-xl">
+                    <h2 class="text-3xl font-bold section-title text-white">Publications</h2>
+                    <ul class="list-decimal ml-5 space-y-3 text-gray-300">
+                        <li>A Bingham Plastic Fluid Model for Multiple Stenosed Artery in the Presence of Magnetic Field and Slip Velocity.</li>
+                        <li>Study on the effect of non-Newtonian nature of blood flowing through an elastic artery with slip condition.</li>
+                    </ul>
+                </section>
+            </div>
+
+        </main>
+
+        <!-- Footer (Simple Copyright) -->
+        <footer class="mt-12 text-center text-gray-500 text-sm p-4 border-t border-gray-700">
+            &copy; 2025 Shyamsundar Chatterjee. Professional Profile.
+        </footer>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
